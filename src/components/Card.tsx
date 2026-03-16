@@ -16,7 +16,7 @@ const Card: React.FC<CardProps> = ({ children }) => {
         type: "spring",
         bounce: 0.4
       }}
-      className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-[2.5rem] shadow-2xl p-8 md:p-12 w-full max-w-md mx-4 transform transition-all hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)] relative z-10 text-white"
+      className="bg-white/40 backdrop-blur-xl border border-white/60 rounded-[2.5rem] shadow-xl shadow-[#8d7b68]/5 p-8 md:p-16 w-full max-w-md mx-4 transform transition-all hover:shadow-2xl hover:shadow-[#8d7b68]/10 relative z-10 text-[#5d544b]"
     >
       {children}
     </motion.div>

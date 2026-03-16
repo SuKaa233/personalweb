@@ -1,5 +1,6 @@
 import React from 'react';
-import { Twitter, Instagram, Gamepad2, Mail, Globe } from 'lucide-react';
+import { Gamepad2, Mail } from 'lucide-react';
+import { SiSteam, SiDiscord } from 'react-icons/si';
 
 interface SocialLink {
   platform: string;
@@ -9,25 +10,27 @@ interface SocialLink {
 
 const SocialLinks: React.FC = () => {
   const links: SocialLink[] = [
-    { platform: 'Twitter', url: '#', icon: <Twitter size={24} /> },
-    { platform: 'Instagram', url: '#', icon: <Instagram size={24} /> },
-    { platform: 'VRChat', url: '#', icon: <Gamepad2 size={24} /> },
-    { platform: 'Email', url: 'mailto:contact@example.com', icon: <Mail size={24} /> },
-    { platform: 'Website', url: '#', icon: <Globe size={24} /> },
+    { platform: 'Email', url: 'mailto:2579362548@qq.com', icon: <Mail size={24} /> },
+    { platform: 'VRChat', url: 'https://vrchat.com/home/user/usr_38baad9b-4f86-47fd-bc77-85d962860a37', icon: <Gamepad2 size={24} /> },
+    { platform: 'Steam', url: 'https://steamcommunity.com/profiles/76561198821453204', icon: <SiSteam size={24} /> },
+    { platform: 'Discord', url: 'https://discordapp.com/users/1186930504352682086', icon: <SiDiscord size={24} /> },
   ];
 
   return (
-    <div className="flex justify-center gap-4 flex-wrap">
+    <div className="flex justify-center gap-6 flex-wrap mt-8">
       {links.map((link) => (
         <a
           key={link.platform}
           href={link.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="p-3 bg-white/5 backdrop-blur-md border border-white/10 rounded-xl text-white hover:bg-white/20 hover:text-white transition-all duration-300 hover:scale-110 shadow-lg hover:shadow-blue-500/20"
+          className="group relative p-4 bg-white/60 backdrop-blur-md border border-white/80 rounded-2xl text-[#8d7b68] transition-all duration-300 hover:scale-110 hover:-translate-y-1 shadow-sm hover:shadow-xl hover:shadow-[#8d7b68]/20 overflow-hidden"
           title={link.platform}
         >
-          {link.icon}
+          <div className="relative z-10 group-hover:text-white transition-colors duration-300">
+            {link.icon}
+          </div>
+          <div className="absolute inset-0 bg-[#8d7b68] opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-0" />
         </a>
       ))}
     </div>
