@@ -13,7 +13,7 @@ function App() {
       <Card>
         <div className="flex flex-col items-center">
           <Avatar 
-            src="/avatar.png" 
+            src="./avatar.png" 
             alt="酥咔 Avatar" 
             size={140}
           />
